@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="28" fill="#274435"/>
+  <rect x="28" y="30" width="184" height="34" fill="#1b2f24"/>
+  <text x="120" y="55" font-family="Georgia,serif" font-size="21" letter-spacing="6" fill="#f3ead8" text-anchor="middle">759</text>
+  <rect x="28" y="64" width="184" height="7" fill="#c9a227"/>
+  <!-- guarita -->
+  <rect x="44" y="92" width="86" height="104" fill="#dfe9e4" stroke="#5b4632" stroke-width="5"/>
+  <circle cx="87" cy="128" r="19" fill="#d9a066" stroke="#8a5a33" stroke-width="3"/>
+  <path d="M68 122 a19 15 0 0 1 38 0 z" fill="#274435"/>
+  <rect x="66" y="118" width="42" height="5" fill="#c9a227"/>
+  <path d="M58 196 v-22 a29 20 0 0 1 58 0 v22 z" fill="#274435"/>
+  <rect x="44" y="182" width="86" height="14" fill="#6e5136"/>
+  <!-- interfone -->
+  <rect x="146" y="92" width="52" height="104" rx="7" fill="#c7cbcc" stroke="#4c5154" stroke-width="4"/>
+  <rect x="154" y="102" width="36" height="18" fill="#1d2b1d"/>
+  <circle cx="163" cy="140" r="6" fill="#e8e8e4" stroke="#6b7073" stroke-width="2"/>
+  <circle cx="181" cy="140" r="6" fill="#2e7d4f" stroke="#6b7073" stroke-width="2"/>
+  <circle cx="163" cy="162" r="6" fill="#e8e8e4" stroke="#6b7073" stroke-width="2"/>
+  <circle cx="181" cy="162" r="6" fill="#e8e8e4" stroke="#6b7073" stroke-width="2"/>
+  <circle cx="172" cy="184" r="8" fill="#b23a2e" stroke="#7c241a" stroke-width="3"/>
+  <!-- cancela -->
+  <rect x="28" y="204" width="184" height="12" fill="#f3ead8"/>
+  <path d="M28 216 L52 204 h24 L52 216 z M76 216 L100 204 h24 L100 216 z M124 216 L148 204 h24 L148 216 z M172 216 L196 204 h16 v12 z" fill="#b23a2e"/>
+</svg>
