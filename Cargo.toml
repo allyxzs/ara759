@@ -1,0 +1,18 @@
+[package]
+name = "ara759"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 759 Gateway de APIs — porta única com auth, limites e métricas, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara759"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara759"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
